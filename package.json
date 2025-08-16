@@ -1,0 +1,27 @@
+{
+  "name": "@base/wallet-connector-2025",
+  "version": "1.0.0",
+  "description": "Advanced cross-chain interoperability protocol for Base blockchain with seamless asset transfers",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "deploy": "hardhat deploy --network base"
+  },
+  "dependencies": {
+    "@base/sdk": "^2.1.0",
+    "ethers": "^6.8.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "@chainlink/contracts": "^0.8.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.0",
+    "hardhat": "^2.19.0",
+    "jest": "^29.7.0"
+  },
+  "keywords": ["base", "blockchain", "wallet", "connector", "defi", "cross-chain"],
+  "author": "Base Ecosystem",
+  "license": "MIT"
+}
